@@ -17,12 +17,33 @@ mechanism for the 802.11n/ac standard based on Minstrel, and is
 based on the approach of probing the channel to dynamically learn
 about working rates that can be supported
 
-For the comparison these Rate Adaptation Algorithms, We have referred the below paper.
- Reference Paper : [A comparative simulation study of rate adaptation algorithms in wireless LANs](https://www.researchgate.net/publication/262295886_A_comparative_simulation_study_of_rate_adaptation_algorithms_in_wireless_LANs)
+For the comparison these Rate Adaptation Algorithms, We have used topology from the below paper.
+
+Reference Paper : [A comparative simulation study of rate adaptation algorithms in wireless LANs](https://www.researchgate.net/publication/262295886_A_comparative_simulation_study_of_rate_adaptation_algorithms_in_wireless_LANs)
 
 ![Used Topology](https://github.com/DodiyaParth/802.11ac_compatible_RAAs_Performance_Analysis_in_NS3/blob/main/topology.png)
 
 The above figure shows the topology we used for the comparison of the RAAs which we created by modifying the file “​ examples/tutorials/third.cc” ​ in ns-3. The topology contains 10 wired LAN nodes connected to each other and one of the nodes is connected to the stationary Access Point(AP) of the Wireless Network using a point to point link with 50Mbps bandwidth and 10ms delay.
 
+Simulation Parameters,
+| Error Rate Model                  | NistErrorRateModel                                |
+|-----------------------------------|---------------------------------------------------|
+| Channel Delay Model               | ConstantSpeedPropagationDelayModel                |
+| Channel Loss Model                | LogDistancePropagationLossModel                   |
+| MAC(Station/AP) Type              | Sta WifiMac/ ApWifiMac                            |
+| Application Data Rate             | 1 Mbps                                            |
+| Packet Size                       | 1024 bytes                                        |
+| Number of nodes                   | 10/24 Nodes                                       |
+| Mobility Model                    | RandomDirectional2dMobilityModel                  |
+| Mobility Speed                    | Random Variable : U(15.0 mps, 20.0 mps)           |
+| Simulation Topology of Wifi nodes | Grid, rectangle range: (-100m, 100m, -100m, 100m) |
 
+We have simulated this topology with three different RAAs (Ideal, Constant & MinstrelHT) And No. of STAs from 3 to 12. From, Those simulations we got values of average Throughput and average Delay which can be seen in the below Images.
+
+<kbd>
+<img src="https://github.com/DodiyaParth/802.11ac_compatible_RAAs_Performance_Analysis_in_NS3/blob/main/Graphs/averageDelay.png" width="560" height="340">
+</kbd>
+<kbd>
+<img src="https://github.com/DodiyaParth/802.11ac_compatible_RAAs_Performance_Analysis_in_NS3/blob/main/Graphs/averageThroughput.png" width="560" height="340">
+</kbd>
 
