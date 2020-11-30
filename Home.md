@@ -20,7 +20,9 @@ about working rates that can be supported
 For the comparison these Rate Adaptation Algorithms, We have referred the below paper.
  Reference Paper : [A comparative simulation study of rate adaptation algorithms in wireless LANs](https://www.researchgate.net/publication/262295886_A_comparative_simulation_study_of_rate_adaptation_algorithms_in_wireless_LANs)
 
+![Used Topology](https://github.com/DodiyaParth/802.11ac_compatible_RAAs_Performance_Analysis_in_NS3/blob/main/topology.png)
 
+The above figure shows the topology we used for the comparison of the RAAs which we created by modifying the file “​ examples/tutorials/third.cc” ​ in ns-3. The topology contains 10 wired LAN nodes connected to each other and one of the nodes is connected to the stationary Access Point(AP) of the Wireless Network using a point to point link with 50Mbps bandwidth and 10ms delay.
 
 
 
